@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Modelos e arquivos grandes, se quiser evitar subir
+# models/*.pkl
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
